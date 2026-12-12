@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "url": "https://aka.doubaocdn.com/s/5ycghiobzJ",
-  "note": "1.0.7：界面全重做（白底卡片、蓝色主色、底部三栏带图标），不再是全黑；新增「自动扫一遍」——它自己往下翻页收活动；扫到的东西先进候选区，只收报名中的，已结束的自动丢掉，你勾了才进提醒清单。"
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "url": "https://aka.doubaocdn.com/s/ajhjVwqunj",
+  "note": "1.0.8：修界面——去掉顶部黑标题条（与你看到的两层标题）、修正卡片右侧超出屏幕、底部导航不再遮内容；自动扇面：一打开到梦空间的活动列表，它自己就往下翻着收，不用点任何按钮。"
 }
