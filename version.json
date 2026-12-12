@@ -1,1 +1,6 @@
-{"versionCode":4,"versionName":"1.0.3","url":"https://aka.doubaocdn.com/s/aAmxTRgntQ","note":"1.0.3：修了“检查更新说已是最新”的问题——现在同时向两个源拿清单、取版本更高的，并告诉你服务器上是几版。"}
+{
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "url": "https://aka.doubaocdn.com/s/GACmWcK4qO",
+  "note": "1.0.4：修好了乱读系统界面——现在只读到梦空间里的文字；界面改成活动/AI/我的三页；AI 页可以用大模型把活动名和报名时间一次认出来。"
+}
