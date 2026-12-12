@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "url": "https://aka.doubaocdn.com/s/YJGFUU9teR",
-  "note": "1.0.6：修好了读到梦空间认不出——它的真实包名是 com.jingcai.apps.qualitydev，以前没写死；又加了拿不到窗口时的兵底、开了网页无障碍增强。读屏被系统关闭时会每30分钟发通知叫你重开，我的页新增诊断。"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "url": "https://aka.doubaocdn.com/s/5ycghiobzJ",
+  "note": "1.0.7：界面全重做（白底卡片、蓝色主色、底部三栏带图标），不再是全黑；新增「自动扫一遍」——它自己往下翻页收活动；扫到的东西先进候选区，只收报名中的，已结束的自动丢掉，你勾了才进提醒清单。"
 }
