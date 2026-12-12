@@ -1,6 +1,6 @@
 {
   "versionCode": 6,
   "versionName": "1.0.5",
-  "url": "https://aka.doubaocdn.com/s/fgO9apiJTg",
-  "note": "1.0.5：更新检测改成同时问 5 个源（含 GitHub 接口，不吃缓存），谁新用谁；检查更新时会列出每个源查到的版本，不再因为缓存报“已是最新”。界面是活动/AI/我的三页，读屏只读到梦空间。"
+  "url": "https://aka.doubaocdn.com/s/7jc17RydVO",
+  "note": "1.0.5：更新检测同时问 5 个源（含 GitHub 接口），谁查到的新用谁，并把每个源的结果列出来；界面是活动/AI/我的三页，读屏只读5idream。"
 }
