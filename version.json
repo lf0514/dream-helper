@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "1.7.1",
-  "url": "https://aka.doubaocdn.com/s/KVc7q20g9t",
-  "note": "1.7.1：活动与打卡的「···」改成 App 自绘面板（圆角、可点关闭）；页签切换加上滑淡入动画；返回逻辑理顺（先关浮层→回首页→再按退出）。"
+  "versionCode": 38,
+  "versionName": "1.7.2",
+  "url": "https://aka.doubaocdn.com/s/lUupDYxmiu",
+  "note": "1.7.2：读取提速。所有固定等待改成探到页面就继续（详情页 420ms 起轮询、返回 320ms、翻页 650ms），单条从约 2.6 秒降到 1 秒左右。"
 }
