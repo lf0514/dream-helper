@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.5.1",
-  "url": "https://aka.doubaocdn.com/s/sjhcDaUKcV",
-  "note": "1.5.1：底部导航变成首页 / AI / 设置，AI 在中间。AI 页是能直接聊的对话框：问哪些活动值得报、怎么报名签到写心得；每次只带最近 6 句对话和最多 10 条活动摘要，回复封顶 500 tokens，便宜。首页活动点「𞳿」→「问 AI 怎么报」会直接跳到 AI 页提问。"
+  "versionCode": 24,
+  "versionName": "1.5.2",
+  "url": "https://aka.doubaocdn.com/s/mSVnDz0s9m",
+  "note": "1.5.2：修 1.5.1 一打开就闪退。原因是底部导航从两页加到三页时，页面数组还声明为 2，创建 AI 页时直接数组越界。已改成 3，并加了崩溃记录，下次再崩会告诉你崩在哪一行。"
 }
