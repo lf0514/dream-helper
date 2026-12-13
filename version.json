@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.6.4",
-  "url": "https://aka.doubaocdn.com/s/F9g5mtr8kP",
-  "note": "1.6.4：设置改为「我的」页（头像/统计/自绘列表）；新增清除缓存、隐私政策、用户协议、开源致谢；AI 回答长按可导出 Word / PDF / PPT。"
+  "versionCode": 31,
+  "versionName": "1.6.5",
+  "url": "https://aka.doubaocdn.com/s/k4zfofpKO8",
+  "note": "1.6.5：深度思考/联网/技能移到输入框上方；技能可选 Word/PDF/PPT，回答完自动生成文件并给出可点开关卡；读取按钮加进度状态。"
 }
