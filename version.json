@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.6.5",
-  "url": "https://aka.doubaocdn.com/s/k4zfofpKO8",
-  "note": "1.6.5：深度思考/联网/技能移到输入框上方；技能可选 Word/PDF/PPT，回答完自动生成文件并给出可点开关卡；读取按钮加进度状态。"
+  "versionCode": 32,
+  "versionName": "1.6.6",
+  "url": "https://aka.doubaocdn.com/s/JZwfKdUyC5",
+  "note": "1.6.6：重写列表识别，直接按文字挑标题，不再依赖卡片容器；读不到新条目就往下翻（最多 3 次、60 条）；以前读过的活动不再重复读。"
 }
