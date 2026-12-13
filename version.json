@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.6.7",
-  "url": "https://aka.doubaocdn.com/s/qVDmSVU6HO",
-  "note": "1.6.7：自己发的话靠右；等回答时显示「思考中 Ns」秒数；技能只决定默认格式，不选也能按你的话自动生成；文件卡点开是应用内预览（PDF 逐页、Word/PPT 抽文本），不再跳下载。"
+  "versionCode": 34,
+  "versionName": "1.6.8",
+  "url": "https://aka.doubaocdn.com/s/hWJ3M2le8U",
+  "note": "1.6.8：修长文被截断。回答被长度截断时自动续写（最多补 4 段）直到写完；写作用输出上限提到 6000（深度思考 8000），读超时也放宽。"
 }
