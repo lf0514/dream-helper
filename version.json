@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "url": "https://aka.doubaocdn.com/s/nDwVi5tBQg",
-  "note": "1.0.9：新方法——用你登录过到梦空间的网页会话去拉活动，不用你翻页也不用读屏。先到「我的」登录一次，之后每次开 App 它自己同步（2小时内的缓存）。"
+  "versionCode": 11,
+  "versionName": "1.1.0",
+  "url": "https://aka.doubaocdn.com/s/BsUVkqAk4a",
+  "note": "1.1.0：登录页白屏修了——加了状态行会显示加载进度和失败原因，空页会直接告诉你是不是系统 WebView 被禁；可一键切手机版/电脑版，也能跳系统浏览器。"
 }
