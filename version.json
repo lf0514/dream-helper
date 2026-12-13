@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.5.0",
-  "url": "https://aka.doubaocdn.com/s/hBpPvCKzjF",
-  "note": "1.5.0：底部导航重做，图标和文字严格居中对齐；加入 AI：设置里填一次 DeepSeek Key，读取时规则认不出的详情页自动交给 AI 兜底识别；每个活动点「𞳿」有「问 AI 怎么报」，直接给准备清单和踩坑提醒。"
+  "versionCode": 23,
+  "versionName": "1.5.1",
+  "url": "https://aka.doubaocdn.com/s/sjhcDaUKcV",
+  "note": "1.5.1：底部导航变成首页 / AI / 设置，AI 在中间。AI 页是能直接聊的对话框：问哪些活动值得报、怎么报名签到写心得；每次只带最近 6 句对话和最多 10 条活动摘要，回复封顶 500 tokens，便宜。首页活动点「𞳿」→「问 AI 怎么报」会直接跳到 AI 页提问。"
 }
