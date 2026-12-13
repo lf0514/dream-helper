@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "url": "https://aka.doubaocdn.com/s/ajhjVwqunj",
-  "note": "1.0.8：修界面——去掉顶部黑标题条（与你看到的两层标题）、修正卡片右侧超出屏幕、底部导航不再遮内容；自动扇面：一打开到梦空间的活动列表，它自己就往下翻着收，不用点任何按钮。"
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "url": "https://aka.doubaocdn.com/s/nDwVi5tBQg",
+  "note": "1.0.9：新方法——用你登录过到梦空间的网页会话去拉活动，不用你翻页也不用读屏。先到「我的」登录一次，之后每次开 App 它自己同步（2小时内的缓存）。"
 }
