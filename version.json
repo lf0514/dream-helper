@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.4.1",
-  "url": "https://aka.doubaocdn.com/s/qI4TUCBFog",
-  "note": "1.4.1：修「点读取不开到梦空间」。原来多绕了一个透明页去拉，被系统当成后台启动拦了；现在直接从助手自己前台跳出到梦空间，3 秒后开始自动读。另外，自动识别在一键读取期间不再插手，避免又把活动时间当成报名时间凑出重复条目。"
+  "versionCode": 20,
+  "versionName": "1.4.2",
+  "url": "https://aka.doubaocdn.com/s/EbRuurV358",
+  "note": "1.4.2：修「明明装了还说到没找到到梦空间」。安卓 11 起有包可见性限制，应用默认看不到别的 App，getLaunchIntent 直接返回空。已在清单里声明可见的包与桌面启动器查询，并加了扫桌面应用技名字的兑底。"
 }
