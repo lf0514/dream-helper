@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.4.2",
-  "url": "https://aka.doubaocdn.com/s/EbRuurV358",
-  "note": "1.4.2：修「明明装了还说到没找到到梦空间」。安卓 11 起有包可见性限制，应用默认看不到别的 App，getLaunchIntent 直接返回空。已在清单里声明可见的包与桌面启动器查询，并加了扫桌面应用技名字的兑底。"
+  "versionCode": 21,
+  "versionName": "1.4.3",
+  "url": "https://aka.doubaocdn.com/s/aGWnelUqox",
+  "note": "1.4.3：修两个大问题。一、自己往下找了：首页只露 4 条，现在先自动点「更多」进完整列表，再一屏屏往下翻，最多 5 屏，没滚动会重试。二、有进度了：读取全程挂一条常驻通知，实时显示已读几条、正在读哪个活动；读完自动跳到确认页。"
 }
