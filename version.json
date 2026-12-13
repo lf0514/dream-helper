@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.6.8",
-  "url": "https://aka.doubaocdn.com/s/hWJ3M2le8U",
-  "note": "1.6.8：修长文被截断。回答被长度截断时自动续写（最多补 4 段）直到写完；写作用输出上限提到 6000（深度思考 8000），读超时也放宽。"
+  "versionCode": 35,
+  "versionName": "1.6.9",
+  "url": "https://aka.doubaocdn.com/s/uf65XbsPS0",
+  "note": "1.6.9：点活动打开详情面板（报名/活动时间、ID、人数、积分、分类、范围、地点、原文）；读取中弹浮动提示；翻页上限提高，活动ID+标题双重去重。"
 }
