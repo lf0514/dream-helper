@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.5.3",
-  "url": "https://aka.doubaocdn.com/s/gAgUf0sGTM",
-  "note": "1.5.3：修 AI 的毛病。以前你发「你好」它也拉一堆垃圾活动做分析——现在只有真的问到活动、报名、签到、时间才挂清单，闲聊就一句话回；回答压到 120 字以内；气泡按文字长度收缩不再撑满整行；键盘发送键也能发。"
+  "versionCode": 26,
+  "versionName": "1.6.0",
+  "url": "https://aka.doubaocdn.com/s/mN2TOC9AMQ",
+  "note": "1.6.0：AI 页支持多对话（右上「＋新对话」、「历史」可切换/删）、支持深度思考（deepseek-reasoner，慢但想得细）和联网（先抓 Bing 前三条再答，不需要额外 key）。对话存在本机，最多保留所有历史。"
 }
