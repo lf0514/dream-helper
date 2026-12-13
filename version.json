@@ -1,6 +1,6 @@
 {
   "versionCode": 28,
   "versionName": "1.6.2",
-  "url": "https://aka.doubaocdn.com/s/cYb...",
-  "note": "x"
+  "url": "https://aka.doubaocdn.com/s/cbYoabeonU",
+  "note": "1.6.2：对话列表不再用系统弹框。改成从底部升起的自绘面板：圆角、当前对话高亮、每行可单独删除，底部一个「＋ 新对话」大按钮，点空白处关掉。"
 }
