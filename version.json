@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.6.9",
-  "url": "https://aka.doubaocdn.com/s/uf65XbsPS0",
-  "note": "1.6.9：点活动打开详情面板（报名/活动时间、ID、人数、积分、分类、范围、地点、原文）；读取中弹浮动提示；翻页上限提高，活动ID+标题双重去重。"
+  "versionCode": 36,
+  "versionName": "1.7.0",
+  "url": "https://aka.doubaocdn.com/s/BajeMoSa3L",
+  "note": "1.7.0：整体 UI 按 OriginOS 风格重做。大圆角卡片+细描边、悬浮胶囊底栏（选中整块淡蓝）、我的页蓝色渐变头部、输入框胶囊化、气泡与按钮统一。"
 }
