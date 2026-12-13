@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.6.6",
-  "url": "https://aka.doubaocdn.com/s/JZwfKdUyC5",
-  "note": "1.6.6：重写列表识别，直接按文字挑标题，不再依赖卡片容器；读不到新条目就往下翻（最多 3 次、60 条）；以前读过的活动不再重复读。"
+  "versionCode": 33,
+  "versionName": "1.6.7",
+  "url": "https://aka.doubaocdn.com/s/qVDmSVU6HO",
+  "note": "1.6.7：自己发的话靠右；等回答时显示「思考中 Ns」秒数；技能只决定默认格式，不选也能按你的话自动生成；文件卡点开是应用内预览（PDF 逐页、Word/PPT 抽文本），不再跳下载。"
 }
