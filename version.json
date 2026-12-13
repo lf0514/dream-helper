@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.6.3",
-  "url": "https://aka.doubaocdn.com/s/ctM7tuP7B8",
-  "note": "1.6.3：顶栏（标题+版本号）拿掉；读取按钮从悬浮改成页面底部固定的一条操作栏，不再盖住活动列表。"
+  "versionCode": 30,
+  "versionName": "1.6.4",
+  "url": "https://aka.doubaocdn.com/s/F9g5mtr8kP",
+  "note": "1.6.4：设置改为「我的」页（头像/统计/自绘列表）；新增清除缓存、隐私政策、用户协议、开源致谢；AI 回答长按可导出 Word / PDF / PPT。"
 }
