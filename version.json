@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.0",
-  "url": "https://aka.doubaocdn.com/s/PpYnUCgBR4",
-  "note": "1.2.0：结构重做——只剩首页和设置两页。首页只看两件事：要报的活动、今天要打的卡；整个首页只有一个主按钮「扇一遍」。改时间、删除、加打卡全部收进「⋯」菜单，不再到处是按钮。"
+  "versionCode": 14,
+  "versionName": "1.2.1",
+  "url": "https://aka.doubaocdn.com/s/Cucw7ZwelN",
+  "note": "1.2.1：把混进来的菜单文字（部落名称、成绩单、APP使用说明、页码）全筛掉：加了黑名单、要求整屏真的像活动列表才开始收、每条附近必须有时间或状态；候选默认只勾有报名时间的。"
 }
