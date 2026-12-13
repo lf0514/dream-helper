@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "1.7.0",
-  "url": "https://aka.doubaocdn.com/s/BajeMoSa3L",
-  "note": "1.7.0：整体 UI 按 OriginOS 风格重做。大圆角卡片+细描边、悬浮胶囊底栏（选中整块淡蓝）、我的页蓝色渐变头部、输入框胶囊化、气泡与按钮统一。"
+  "versionCode": 37,
+  "versionName": "1.7.1",
+  "url": "https://aka.doubaocdn.com/s/KVc7q20g9t",
+  "note": "1.7.1：活动与打卡的「···」改成 App 自绘面板（圆角、可点关闭）；页签切换加上滑淡入动画；返回逻辑理顺（先关浮层→回首页→再按退出）。"
 }
