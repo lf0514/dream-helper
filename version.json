@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.0",
-  "url": "https://aka.doubaocdn.com/s/BsUVkqAk4a",
-  "note": "1.1.0：登录页白屏修了——加了状态行会显示加载进度和失败原因，空页会直接告诉你是不是系统 WebView 被禁；可一键切手机版/电脑版，也能跳系统浏览器。"
+  "versionCode": 13,
+  "versionName": "1.2.0",
+  "url": "https://aka.doubaocdn.com/s/PpYnUCgBR4",
+  "note": "1.2.0：结构重做——只剩首页和设置两页。首页只看两件事：要报的活动、今天要打的卡；整个首页只有一个主按钮「扇一遍」。改时间、删除、加打卡全部收进「⋯」菜单，不再到处是按钮。"
 }
