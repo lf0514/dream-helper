@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "1.7.2",
-  "url": "https://aka.doubaocdn.com/s/lUupDYxmiu",
-  "note": "1.7.2：读取提速。所有固定等待改成探到页面就继续（详情页 420ms 起轮询、返回 320ms、翻页 650ms），单条从约 2.6 秒降到 1 秒左右。"
+  "versionCode": 39,
+  "versionName": "1.7.3",
+  "url": "https://aka.doubaocdn.com/s/QvPr6wXXp1",
+  "note": "1.7.3：取消自动读取。首页底部改成「导入活动 → 粘贴」：截图后用系统提取文字，粘进来直接认出标题/报名时间/活动时间/ID/人数/分类/范围/学分，加一条就自动排提醒（报名前 30 分钟 + 截止前 2 小时）。"
 }
